@@ -1,3 +1,3 @@
 # app_cuoi_ky
 
-A new Flutter project.
+Bài thi cuối kỳ thực hành flutter
